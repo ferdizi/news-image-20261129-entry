@@ -1,10 +1,10 @@
 # THE SUNDAY WORLD — news-image-20261129
 
-![bounty](https://make.fun/badge/news-image-20261129.svg)
-![rank](https://make.fun/badge/news-image-20261129/ferdizi/news-image-20261129-entry/rank.svg)
-![reward](https://make.fun/badge/news-image-20261129/ferdizi/news-image-20261129-entry/reward.svg)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/ferdizi/news-image-20261129-entry/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/ferdizi/news-image-20261129-entry/reward.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-Bounty: https://make.fun/bounty/news-image-20261129
+Bounty: [news-image-20261129](https://make.fun/bounty/news-image-20261129)
 
 One broadsheet image that sums up the world's news of **Sunday 29 November 2026**:
 33 stories across 11 regions, 14 scenes drawn with code, a timeline in UTC, a dotted
