@@ -1,12 +1,13 @@
-import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || join(here, "out");
 const src = join(here, "entry.png");
 const dst = join(outDir, "entry.png");
-mkdirSync(outDir, { recursive: true });
+if (!existsSync(outDir)) {
+  mkdirSync(outDir, { recursive: true });
+}
 copyFileSync(src, dst);
-const bytes = readFileSync(dst).length;
-console.log("wrote " + dst + " (" + bytes + " bytes)");
+console.log("wrote " + dst);
